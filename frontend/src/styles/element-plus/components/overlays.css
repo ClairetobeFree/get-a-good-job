@@ -1,0 +1,19 @@
+/* Dialogs, poppers, dropdowns and tooltips (including teleported content). */
+.el-dialog {
+  --el-dialog-title-font-size: var(--font-size-heading-medium);
+  --el-dialog-font-line-height: 1.5;
+  --el-dialog-title-color: var(--color-text-primary);
+  --el-dialog-content-font-size: var(--font-size-body-large);
+  --el-dialog-content-color: var(--color-text-secondary);
+}
+
+.el-dropdown-menu__item:not(.is-disabled):focus,
+.el-dropdown-menu__item:not(.is-disabled):hover,
+.el-select-dropdown__item.is-hovering {
+  color: var(--color-primary-default);
+  background-color: var(--color-primary-disabled);
+}
+
+.el-tooltip__trigger:focus-visible {
+  outline-color: var(--color-primary-default);
+}

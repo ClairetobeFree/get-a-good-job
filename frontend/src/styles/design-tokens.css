@@ -1,0 +1,87 @@
+/* Generated from the local variables in Figma: Get-A-Good-Job. */
+:root {
+  /* Color: Primary */
+  --color-primary-default: #2d62c7;
+  --color-primary-selected: #2856ad;
+  --color-primary-hover: #4270c7;
+  --color-primary-disabled: #91b3f2;
+
+  /* Color: Secondary */
+  --color-secondary-default: #40abed;
+  --color-secondary-selected: #2881ad;
+  --color-secondary-hover: #429ac7;
+  --color-secondary-disabled: #91d2f2;
+  --color-secondary-light8: #c9edff;
+  --color-secondary-light9: #c9edff;
+
+  /* Color: Warning */
+  --color-warning-default: #e58a2e;
+  --color-warning-selected: #cc7014;
+  --color-warning-hover: #d9822b;
+  --color-warning-disabled: #f2c291;
+
+  /* Color: Red */
+  --color-red-default: #e54252;
+  --color-red-selected: #cc1427;
+  --color-red-hover: #d92b3c;
+  --color-red-disabled: #f2919b;
+
+  /* Color: Green */
+  --color-green-default: #53b224;
+  --color-green-selected: #3d990f;
+  --color-green-hover: #48a61a;
+  --color-green-disabled: #9bd57e;
+
+  /* Color: Text */
+  --color-text-primary: #333740;
+  --color-text-secondary: #484d59;
+  --color-text-description: #667080;
+  --color-text-disabled: #99a6bf;
+
+  /* App shell and Jobs surfaces from Figma */
+  --color-page-canvas: #ebf0f8;
+  --color-page-panel: rgb(255 255 255 / 90%);
+  --color-sidebar-surface: rgb(34 35 38 / 80%);
+  --color-sidebar-active: var(--color-primary-disabled);
+  --color-text-on-dark-muted: #dadce0;
+  --color-surface-white: #fff;
+  --color-sidebar-hover: rgb(255 255 255 / 8%);
+  --color-job-analysis-start: #2d60c7;
+  --color-job-analysis-end: #f77251;
+
+  --gradient-query-action: linear-gradient(112.7deg, var(--color-primary-default), var(--color-primary-hover));
+  --gradient-job-analysis: linear-gradient(112.7deg, var(--color-job-analysis-start), var(--color-job-analysis-end));
+  --background-framework-image: url('../assets/figma/framework-background.svg');
+
+  --shadow-sidebar: 0 4px 4px rgb(0 0 0 / 25%);
+  --shadow-jobs-panel: 0 2px 12.9px rgb(126 126 126 / 25%);
+  --shadow-select: 0 2px 8.4px rgb(159 159 159 / 25%);
+  --shadow-model-select: 2px 2px 4px rgb(135 135 135 / 25%);
+  --shadow-action: 2px 2px 8.8px rgb(137 137 137 / 25%), inset 1px 1px 4px rgb(255 255 255 / 25%);
+
+  --radius-sidebar: 16px;
+  --radius-jobs-panel: 16px;
+  --radius-model-select: 8px;
+  --radius-field: 4px;
+  --radius-analysis-card: 8px;
+  --layout-sidebar-width: 102px;
+  --layout-shell-padding: 20px;
+  --layout-shell-gap: 20px;
+  --layout-content-gap: 10px;
+  --layout-header-height: 56px;
+
+  /* Typography */
+  --font-family-default: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --font-size-caption: 12px;
+  --font-size-body-small: 13px;
+  --font-size-body-large: 14px;
+  --font-size-heading-small: 15px;
+  --font-size-heading-medium: 16px;
+  --font-size-heading-large: 20px;
+}

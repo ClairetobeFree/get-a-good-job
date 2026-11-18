@@ -1,0 +1,35 @@
+/* Cards, tables, tags, skeletons, scrollbar and empty states. */
+.el-card {
+  --el-card-text-color: var(--color-text-primary);
+}
+
+.el-table {
+  --el-table-text-color: var(--color-text-secondary);
+  --el-table-header-text-color: var(--color-text-primary);
+  --el-table-row-hover-bg-color: var(--color-primary-disabled);
+  --el-table-current-row-bg-color: var(--color-primary-disabled);
+}
+
+.el-tag--success {
+  --el-tag-text-color: var(--color-green-selected);
+  --el-tag-bg-color: var(--color-green-disabled);
+  --el-tag-border-color: var(--color-green-disabled);
+}
+
+.el-tag--warning {
+  --el-tag-text-color: var(--color-warning-selected);
+  --el-tag-bg-color: var(--color-warning-disabled);
+  --el-tag-border-color: var(--color-warning-disabled);
+}
+
+.el-tag--danger {
+  --el-tag-text-color: var(--color-red-selected);
+  --el-tag-bg-color: var(--color-red-disabled);
+  --el-tag-border-color: var(--color-red-disabled);
+}
+
+.el-tag--info {
+  --el-tag-text-color: var(--color-text-secondary);
+  --el-tag-bg-color: var(--color-text-disabled);
+  --el-tag-border-color: var(--color-text-disabled);
+}

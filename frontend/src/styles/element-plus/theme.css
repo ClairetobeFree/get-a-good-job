@@ -1,0 +1,59 @@
+/* Semantic bridge from project design tokens to Element Plus public CSS variables. */
+:root {
+  --el-color-primary: var(--color-primary-default);
+  --el-color-primary-light-3: var(--color-primary-hover);
+  --el-color-primary-light-5: var(--color-primary-disabled);
+  --el-color-primary-light-7: var(--color-primary-disabled);
+  --el-color-primary-light-8: var(--color-primary-disabled);
+  --el-color-primary-light-9: var(--color-primary-disabled);
+  --el-color-primary-dark-2: var(--color-primary-selected);
+
+  --el-color-success: var(--color-green-default);
+  --el-color-success-light-3: var(--color-green-hover);
+  --el-color-success-light-5: var(--color-green-disabled);
+  --el-color-success-light-7: var(--color-green-disabled);
+  --el-color-success-light-8: var(--color-green-disabled);
+  --el-color-success-light-9: var(--color-green-disabled);
+  --el-color-success-dark-2: var(--color-green-selected);
+
+  --el-color-warning: var(--color-warning-default);
+  --el-color-warning-light-3: var(--color-warning-hover);
+  --el-color-warning-light-5: var(--color-warning-disabled);
+  --el-color-warning-light-7: var(--color-warning-disabled);
+  --el-color-warning-light-8: var(--color-warning-disabled);
+  --el-color-warning-light-9: var(--color-warning-disabled);
+  --el-color-warning-dark-2: var(--color-warning-selected);
+
+  --el-color-danger: var(--color-red-default);
+  --el-color-danger-light-3: var(--color-red-hover);
+  --el-color-danger-light-5: var(--color-red-disabled);
+  --el-color-danger-light-7: var(--color-red-disabled);
+  --el-color-danger-light-8: var(--color-red-disabled);
+  --el-color-danger-light-9: var(--color-red-disabled);
+  --el-color-danger-dark-2: var(--color-red-selected);
+
+  --el-color-info: var(--color-secondary-default);
+  --el-color-info-light-3: var(--color-text-secondary);
+  --el-color-info-light-5: var(--color-text-disabled);
+  --el-color-info-light-7: var(--color-text-disabled);
+  --el-color-info-light-8: var( --color-secondary-light8);
+  --el-color-info-light-9: var( --color-secondary-light9);
+  --el-color-info-dark-2: var(--color-text-primary);
+
+  --el-text-color-primary: var(--color-text-primary);
+  --el-text-color-regular: var(--color-text-secondary);
+  --el-text-color-secondary: var(--color-text-description);
+  --el-text-color-placeholder: var(--color-text-disabled);
+  --el-text-color-disabled: var(--color-text-disabled);
+  --el-font-family: var(--font-family-default);
+  --el-font-size-base: var(--font-size-body-large);
+}
+
+/* Element Plus widgets mounted outside the app root inherit the same font. */
+body,
+.el-popper,
+.el-overlay,
+.el-message,
+.el-notification {
+  font-family: var(--font-family-default);
+}

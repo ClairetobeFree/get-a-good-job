@@ -1,0 +1,26 @@
+/* Form labels, validation feedback and field layout. */
+.el-form {
+  --el-text-color-regular: var(--color-text-secondary);
+  --el-font-size-base: var(--font-size-body-large);
+}
+
+.el-form-item {
+  --el-form-label-font-size: var(--font-size-body-large);
+  --el-form-label-color: var(--color-text-secondary);
+}
+
+.el-form-item__label {
+  color: var(--color-text-secondary);
+  font-family: var(--font-family-default);
+  font-size: var(--font-size-body-large);
+  font-weight: var(--font-weight-regular);
+}
+
+.el-form-item.is-required:not(.is-no-asterisk) > .el-form-item__label::before,
+.el-form-item__error {
+  color: var(--color-red-default);
+}
+
+.el-form-item__error {
+  font-size: var(--font-size-caption);
+}

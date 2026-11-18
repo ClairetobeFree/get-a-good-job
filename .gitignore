@@ -1,0 +1,47 @@
+# Python virtual environments and bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Node dependencies and generated frontend files
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# PyInstaller and Electron build outputs
+build/
+dist/
+release/
+*.log
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+
+# Local databases, uploaded resumes, and runtime data
+*.db
+*.sqlite
+*.sqlite3
+resumes/
+data/
+userData/
+
+# Playwright browser downloads
+ms-playwright/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local work notes and captured job-site response data
+/bug记录.xlsx
+/backend/app/services/51jobresponse.json

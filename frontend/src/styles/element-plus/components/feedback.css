@@ -1,0 +1,33 @@
+/* Alerts, messages, notifications and loading indicators. */
+.el-alert--success {
+  --el-alert-bg-color: var(--color-green-disabled);
+  --el-alert-text-color: var(--color-green-selected);
+  --el-alert-border-color: var(--color-green-disabled);
+}
+
+.el-alert--warning {
+  --el-alert-bg-color: var(--color-warning-disabled);
+  --el-alert-text-color: var(--color-warning-selected);
+  --el-alert-border-color: var(--color-warning-disabled);
+}
+
+.el-alert--error {
+  --el-alert-bg-color: var(--color-red-disabled);
+  --el-alert-text-color: var(--color-red-selected);
+  --el-alert-border-color: var(--color-red-disabled);
+}
+
+.el-alert--info {
+  --el-alert-bg-color: var(--color-text-disabled);
+  --el-alert-text-color: var(--color-text-primary);
+  --el-alert-border-color: var(--color-text-disabled);
+}
+
+.el-loading-mask {
+  --el-mask-color: color-mix(in srgb, var(--color-text-primary) 20%, transparent);
+  --el-loading-spinner-size: 28px;
+}
+
+.el-loading-spinner .path {
+  stroke: var(--color-primary-default);
+}
