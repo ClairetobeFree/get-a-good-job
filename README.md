@@ -2,9 +2,9 @@
 
 Electron + Vue 3 + FastAPI 的本地桌面求职工具。项目文档：
 
-- [设计与架构](docs/DESIGN.md)
-- [后台 API 接口说明](docs/API.md)
-- [系统测试用例](docs/TEST_CASES.md)
+- [设计与架构](backend/docs/DESIGN.md)
+- [后台 API 接口说明](backend/docs/API.md)
+- [系统测试用例](backend/docs/TEST_CASES.md)
 
 ## 目录
 ```
