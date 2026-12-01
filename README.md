@@ -23,7 +23,7 @@ npm run dev                  # 启动 Vite + Electron（Electron 会自动拉起
 npm run dev:backend          # 127.0.0.1:8765
 npm run dev:frontend         # http://localhost:5173
 ```
-后端接口文档：http://127.0.0.1:8765/docs
+后端接口文档，启动后端服务后访问：http://127.0.0.1:8765/docs
 
 ## 首次使用
 1. 启动后进入初始化向导：目标岗位、所在城市必填，其余可选。
